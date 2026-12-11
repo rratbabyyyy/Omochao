@@ -24,11 +24,6 @@ public class MainWindow extends JFrame {
     setForeground( new Color(255, 255, 255) );
     setBackground( getForeground() );
 
-    setIconImage( ImageIO.read( new File( "resources/images/omochao.png" ) ) );
-
-    //Image icon = ImageIO.read( new File( "resources/images/omochao.png0001.png" ) );
-    //setIconImage( icon );
-
     title = new JLabel( "Welcome to Omochao!", SwingConstants.CENTER );
     title.setBounds(0, 10, x, 40);
     title.setFont( new Font("PT Sans Caption", 1, 36) );
