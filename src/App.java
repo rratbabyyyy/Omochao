@@ -13,7 +13,7 @@ public class App {
         MainWindow frame = new MainWindow();
         frame.setVisible(true);
 
-        Player p = new Player( "resources/sounds/omochao" );
+        Player p = new Player( "resources/sounds/Omochao" );
         Timer t = new Timer();
 
         /*
