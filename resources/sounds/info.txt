@@ -1,0 +1,7 @@
+Here's the directory to extract the Omochao lines in.
+Or you can put any folder of WAV files here and just call it "Omochao".
+
+You can download Omochao's SA2 voicelines from:
+https://sounds.spriters-resource.com/gamecube/sonicadventure2battle/asset/395325/
+
+Idk, dude.
